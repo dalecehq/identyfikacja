@@ -1,0 +1,5 @@
+{
+  "tusz": { "hex": "#0d0c0a", "rgb": [13, 12, 10], "rola": "tekst, logo, ciemne piksele obrazu" },
+  "papier": { "hex": "#ece6d6", "rgb": [236, 230, 214], "rola": "tło, jasne piksele, logo w negatywie" },
+  "papier-2": { "hex": "#e2dbc8", "rgb": [226, 219, 200], "rola": "tylko do odróżnienia sekcji na tle papieru" }
+}

@@ -1,0 +1,15 @@
+/* Dalece: kolory marki. Tylko dwa kolory (1-bit) + jeden pomocniczy do sekcji. */
+
+:root {
+  --dalece-tusz: #0d0c0a; /* tekst, logo, ciemne piksele obrazu */
+  --dalece-papier: #ece6d6; /* tło, jasne piksele, logo w negatywie */
+  --dalece-papier-2: #e2dbc8; /* tylko do odróżnienia sekcji na tle papieru */
+}
+
+/* Tailwind CSS 4: dodaj do pliku z @import "tailwindcss";
+@theme inline {
+  --color-tusz: var(--dalece-tusz);
+  --color-papier: var(--dalece-papier);
+  --color-papier-2: var(--dalece-papier-2);
+}
+*/
