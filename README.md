@@ -39,7 +39,6 @@ Logo, ikonka, kolory i zasady stylu. Wszystko, czego potrzeba, żeby materiały 
 ```
 identyfikacja/
 ├── STYLE.md          zasady: logo, ikonka, kolory, czcionki, obraz, ruch, język
-├── DECYZJE.md        co wybraliśmy i co odrzuciliśmy
 ├── logo/             logo w SVG i PNG (4 wersje)
 │   ├── zrodlo/       grafika źródłowa z Gemini
 │   └── generuj.py    odtwarza logo z grafiki źródłowej
