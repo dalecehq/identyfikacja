@@ -49,6 +49,12 @@ Litera **D** wycięta prosto z logo, na kwadracie. Podstawowa jest wersja **nega
 
 Każdy rozmiar jest rysowany osobno (`ikonka/generuj.py`), tak żeby piksele litery trafiały w pełne piksele ekranu. Nie skaluj ikonki z innego rozmiaru, tylko weź gotowy plik.
 
+### Obrazek do podglądu linku
+
+![Podgląd linku](udostepnianie/dalece-udostepnianie-1200x630.png)
+
+`udostepnianie/dalece-udostepnianie-1200x630.png`: to, co pokazuje się po wklejeniu linku do strony na LinkedInie, Messengerze, Slacku czy X. Logo i hasło na papierze, z prawej horyzont z tego samego shadera co strona. Ten sam obrazek pasuje jako podgląd repozytoriów na GitHubie (Settings → Social preview).
+
 ## 4. Kolory
 
 Tylko dwa kolory (1-bit). Wszystko, łącznie z obrazami, jest albo tuszem, albo papierem.

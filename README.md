@@ -20,6 +20,7 @@ Logo, ikonka, kolory i zasady stylu. Wszystko, czego potrzeba, żeby materiały 
 | logo z tłem (np. do maila, dokumentu) | [logo/dalece-logo.png](logo/dalece-logo.png) |
 | awatar (GitHub, LinkedIn, social media) | [ikonka/dalece-ikonka-negatyw-512.png](ikonka/dalece-ikonka-negatyw-512.png) |
 | ikonkę strony | [ikonka/favicon-negatyw.ico](ikonka/favicon-negatyw.ico), [ikonka/dalece-ikonka-negatyw.svg](ikonka/dalece-ikonka-negatyw.svg) |
+| obrazek do podglądu linku (1200×630) | [udostepnianie/dalece-udostepnianie-1200x630.png](udostepnianie/dalece-udostepnianie-1200x630.png) |
 | kolory do kodu | [kolory/kolory.css](kolory/kolory.css), [kolory/kolory.json](kolory/kolory.json) |
 
 ## Kolory
@@ -44,7 +45,9 @@ identyfikacja/
 │   └── generuj.py    odtwarza logo z grafiki źródłowej
 ├── ikonka/           litera D: SVG, PNG 16–512 px, favicon.ico
 │   └── generuj.py    odtwarza ikonkę z logo
-└── kolory/           kolory jako CSS i JSON
+├── kolory/           kolory jako CSS i JSON
+└── udostepnianie/    obrazek do podglądu linku 1200×630
+    └── generuj.html  odtwarza go shaderem strony (otwórz w Chrome i zrób zrzut 1200×630)
 ```
 
 Skrypty wymagają Pythona i biblioteki Pillow (`pip install pillow`). Najpierw `logo/generuj.py`, potem `ikonka/generuj.py`.
