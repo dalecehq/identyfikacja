@@ -54,7 +54,7 @@ Skrypty wymagają Pythona i biblioteki Pillow (`pip install pillow`). Najpierw `
 
 ## Gdzie to jest używane
 
-- Strona: [dalecehq/dalecehq.github.io](https://github.com/dalecehq/dalecehq.github.io), https://dalecehq.github.io
+- Strona: https://dalece.com (kod: [dalecehq/dalecehq.github.io](https://github.com/dalecehq/dalecehq.github.io))
 - Wizytówka organizacji na GitHubie: [dalecehq/.github](https://github.com/dalecehq/.github)
 
 ---
