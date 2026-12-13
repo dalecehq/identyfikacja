@@ -1,0 +1,37 @@
+{
+  "opis": "Trzy warianty kolorystyczne materiałów sprzedażowych Dalece (pierwszy raz: oferta dla szkół, grudzień 2026). Podstawą marki zostaje tusz i papier, warianty są do ulotek, ofert i prezentacji.",
+  "wspolne": {
+    "tusz-tekst": { "hex": "#151412", "rola": "tekst na jasnym tle" },
+    "papier-jasny": { "hex": "#fcfaf4", "rola": "tło stron w środku dokumentu, tekst na ciemnym tle" },
+    "piasek": { "hex": "#f2ede0", "rola": "spokojne tło kafelka (np. zdanie „dlaczego”)" },
+    "karta": { "hex": "#fffaf3", "rola": "jasne karty na kolorowym tle" }
+  },
+  "kobalt": {
+    "tlo": { "hex": "#254edb", "rola": "tło okładki i tyłu" },
+    "kobalt-ciemny": { "hex": "#1939ad", "rola": "karta na kobaltowym tle" },
+    "kobalt-jasny": { "hex": "#dce6ff", "rola": "tekst pomocniczy na kobalcie, tło kart na jasnych stronach" },
+    "akcent": { "hex": "#ffd84d", "rola": "„AI.” w tytule, logo na okładce, żółta karta" },
+    "logo": { "na_tle": "#ffd84d", "na_jasnych_stronach": "#254edb" },
+    "horyzont": { "niebo": "#3e67f5", "slonce": "#ff5c39", "poswiata": "#ffd84d", "woda": "#a9c3ff" }
+  },
+  "koral": {
+    "tlo": { "hex": "#e54826", "rola": "tło okładki i tyłu" },
+    "koral-jasny": { "hex": "#ffe2d8", "rola": "tekst pomocniczy na koralu, tło pasków na jasnych stronach" },
+    "tytul": { "hex": "#ffffff", "rola": "tytuł i logo na koralowym tle" },
+    "haslo": { "hex": "#151412", "rola": "hasło „Uczymy. Budujemy. Wspieramy.” na koralu" },
+    "logo": { "na_tle": "#ffffff", "na_jasnych_stronach": "#e54826" },
+    "horyzont": { "niebo": "#ff8a6e", "slonce": "#ffd84d", "poswiata": "#fff4c9", "woda": "#254edb" }
+  },
+  "jasna": {
+    "tlo": { "hex": "#fcfaf4", "rola": "tło wszystkich stron" },
+    "kobalt": { "hex": "#254edb", "rola": "„AI.” w tytule, logo, mocny kafelek" },
+    "koral": { "hex": "#e54826", "rola": "hasło, mocny kafelek" },
+    "pastele": {
+      "niebieski": { "hex": "#dce6ff", "rola": "kafelek (np. nauczyciele)" },
+      "zolty": { "hex": "#fff4c9", "rola": "kafelek (np. uczniowie)" },
+      "mietowy": { "hex": "#cef4de", "rola": "kafelek (np. dyrekcja i administracja)" }
+    },
+    "logo": { "na_tle": "#254edb" },
+    "horyzont": null
+  }
+}

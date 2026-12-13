@@ -27,7 +27,7 @@ Każda wersja jest też w PNG obok SVG. Do druku i stron zawsze używaj SVG.
 
 - **Pole ochronne:** wokół logo zostaw wolne miejsce co najmniej na pół wysokości liter.
 - **Najmniejszy rozmiar:** 120 px szerokości na ekranie, 25 mm w druku. Mniejsze logo zlewa drobne piksele rozpadu w szarą plamę. Poniżej tego rozmiaru używaj ikonki.
-- **Jeden kolor:** logo jest zawsze całe w tuszu albo całe w papierze.
+- **Jeden kolor:** logo jest zawsze całe w jednym kolorze: w tuszu albo w papierze, a w wariantach kolorystycznych (punkt 4) w kolorze dopasowanym do strony.
 - **Nie wolno:** obrysów, cieni, gradientów, poświaty, obracania, rozciągania, zmiany kolejności liter ani „dopieszczania” rozpadu. Rozpad jest częścią znaku i zostaje taki, jaki jest.
 - **Nie składaj logo czcionką.** Logo jest rysowane. Czcionka Tiny5 ma podobny charakter, ale to nie te same litery.
 
@@ -69,6 +69,24 @@ Tylko dwa kolory (1-bit). Wszystko, łącznie z obrazami, jest albo tuszem, albo
 - **Nie używamy czystej bieli ani czystej czerni.** Ciepły papier sprawia, że Dalece wygląda jak druk, a nie jak ekran.
 - **Bez szarości z przezroczystości.** Półtony robimy ditherem (punkt 6).
 - **Gotowe pliki:** `kolory/kolory.css` (zmienne CSS i fragment do Tailwind 4) oraz `kolory/kolory.json`.
+
+### Warianty kolorystyczne materiałów
+
+![Trzy warianty kolorystyczne](kolory/warianty.png)
+
+Do ofert, ulotek i prezentacji mamy trzy warianty w pełnym kolorze. Pierwszy raz użyte w ofercie dla szkół (grudzień 2026). Strona i logo zostają w tusz i papier, warianty są tylko do materiałów sprzedażowych.
+
+| Wariant | Tło okładki | Akcent | Logo | Horyzont na dole |
+| --- | --- | --- | --- | --- |
+| **A. Kobalt** | kobalt `#254edb` | żółty `#ffd84d` („AI.”) | żółte, w środku dokumentu kobaltowe | tak: słońce `#ff5c39`, woda `#a9c3ff` |
+| **B. Koral** | koral `#e54826` | biały tytuł, hasło w kolorze tekstu `#151412` | białe, w środku dokumentu koralowe | tak: słońce `#ffd84d`, woda `#254edb` |
+| **C. Jasna** | jasny papier `#fcfaf4` | kobalt `#254edb` i koral `#e54826`, pastelowe kafelki | kobaltowe | nie |
+
+- **Okładka i tył w kolorze, środek jasny** (`#fcfaf4`), żeby dłuższy tekst czytało się wygodnie.
+- **Proste formy:** karty z zaokrągleniem 4 mm, bez plakietek, numerków i etykiet wersalikami.
+- **Horyzont:** pikselowa poświata i woda, a samo słońce gładkie, okrągłe u góry, z pasami w dolnej części. Bez linii horyzontu.
+- **Bez gradientów i przezroczystości,** bo część przeglądarek PDF rysuje je źle.
+- **Gotowe pliki:** `kolory/warianty.css` (zmienne i klasy `.dalece-kobalt`, `.dalece-koral`, `.dalece-jasna`), `kolory/warianty.json` i podgląd `kolory/warianty.html`.
 
 ## 5. Czcionki
 

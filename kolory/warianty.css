@@ -1,0 +1,49 @@
+/* Dalece: trzy warianty kolorystyczne materiałów sprzedażowych (oferty, ulotki, prezentacje).
+   Podstawa marki to nadal tusz i papier (kolory.css). Opis zasad: STYLE.md, punkt 4. */
+
+:root {
+  --dalece-tekst: #151412;        /* tekst na jasnym tle */
+  --dalece-papier-jasny: #fcfaf4; /* tło stron w środku, tekst na ciemnym tle */
+  --dalece-piasek: #f2ede0;       /* spokojne tło kafelka */
+  --dalece-karta: #fffaf3;        /* jasna karta na kolorowym tle */
+
+  --dalece-kobalt: #254edb;
+  --dalece-kobalt-ciemny: #1939ad;
+  --dalece-kobalt-jasny: #dce6ff;
+  --dalece-zolty: #ffd84d;
+  --dalece-zolty-jasny: #fff4c9;
+  --dalece-koral: #e54826;
+  --dalece-koral-jasny: #ffe2d8;
+  --dalece-mieta: #16794f;
+  --dalece-mieta-jasna: #cef4de;
+}
+
+/* Wariant A: kobalt. Okładka i tył kobaltowe, akcent żółty, logo żółte (na jasnych stronach kobaltowe). */
+.dalece-kobalt {
+  --tlo: var(--dalece-kobalt);
+  --tekst: var(--dalece-papier-jasny);
+  --tekst-pomocniczy: var(--dalece-kobalt-jasny);
+  --akcent: var(--dalece-zolty);
+  --logo: var(--dalece-zolty);
+  --horyzont-niebo: #3e67f5; --horyzont-slonce: #ff5c39; --horyzont-poswiata: #ffd84d; --horyzont-woda: #a9c3ff;
+}
+
+/* Wariant B: koral. Okładka i tył koralowe, tytuł i logo białe, hasło w kolorze tekstu. */
+.dalece-koral {
+  --tlo: var(--dalece-koral);
+  --tekst: #ffffff;
+  --tekst-pomocniczy: var(--dalece-koral-jasny);
+  --akcent: var(--dalece-tekst);
+  --logo: #ffffff;
+  --horyzont-niebo: #ff8a6e; --horyzont-slonce: #ffd84d; --horyzont-poswiata: #fff4c9; --horyzont-woda: #254edb;
+}
+
+/* Wariant C: jasna. Jasne tło, pastelowe kafelki, kobaltowe logo, bez horyzontu. */
+.dalece-jasna {
+  --tlo: var(--dalece-papier-jasny);
+  --tekst: var(--dalece-tekst);
+  --tekst-pomocniczy: #544e44;
+  --akcent: var(--dalece-kobalt);
+  --akcent-2: var(--dalece-koral);
+  --logo: var(--dalece-kobalt);
+}
