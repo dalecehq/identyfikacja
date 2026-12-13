@@ -74,7 +74,7 @@ Tylko dwa kolory (1-bit). Wszystko, łącznie z obrazami, jest albo tuszem, albo
 
 ![Trzy warianty kolorystyczne](kolory/warianty.png)
 
-Do ofert, ulotek i prezentacji mamy trzy warianty w pełnym kolorze. Pierwszy raz użyte w ofercie dla szkół (grudzień 2026). Strona i logo zostają w tusz i papier, warianty są tylko do materiałów sprzedażowych.
+Do ofert, ulotek i prezentacji mamy trzy warianty w pełnym kolorze. Pierwszy raz użyte w ofercie dla szkół (grudzień 2026). Strona internetowa i podstawowe logo zostają w tuszu i papierze, warianty są tylko do materiałów sprzedażowych.
 
 | Wariant | Tło okładki | Akcent | Logo | Horyzont na dole |
 | --- | --- | --- | --- | --- |
